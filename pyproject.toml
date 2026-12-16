@@ -1,0 +1,30 @@
+[project]
+name = "full-stack"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "dj-database-url>=3.1.2",
+    "django>=5.2,<5.3",
+    "django-environ>=0.14.0",
+    "djangorestframework>=3.18.3",
+    "drf-spectacular>=0.30.0",
+    "gunicorn>=27.0.1",
+    "joblib>=1.6.0",
+    "kagglehub>=1.0.3",
+    "numpy>=2.5.5",
+    "openpyxl>=3.1.5",
+    "pandas>=3.1.2",
+    "pillow>=13.0.0",
+    "psycopg[binary]>=3.3.10",
+    "pyyaml>=6.0.4",
+    "scikit-learn>=1.10.0",
+    "whitenoise>=6.12.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.7",
+]
