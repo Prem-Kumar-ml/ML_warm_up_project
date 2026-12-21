@@ -1,0 +1,36 @@
+data:
+  target: "Churn Value"
+
+  drop_columns:
+    - CustomerID
+    - Count
+    - Country
+    - State
+    - City
+    - Zip Code
+    - Lat Long
+    - Latitude
+    - Longitude
+    - Churn Score
+    - CLTV
+    - Churn Reason
+    - Churn Label
+
+split:
+  test_size: 0.2
+  random_state: 42
+
+training:
+  cv_folds: 5
+  scoring: "f1"
+
+models:
+  logistic_regression:
+    max_iter: 1000
+
+  random_forest:
+    n_estimators: 100
+    random_state: 42
+
+output:
+  model_path: "models/churn_pipeline.joblib"
